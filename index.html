@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanan Sadiq | Portfolio</title>
+  <style>
+    /* ===== BASIC STYLE ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      color: #00c6ff;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #00c6ff;
+    }
+
+    /* ===== HERO SECTION ===== */
+    .hero {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      flex-direction: column;
+      padding: 0 20px;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+
+    .hero h3 {
+      font-size: 1.3rem;
+      color: #00c6ff;
+      margin-bottom: 30px;
+    }
+
+    .hero button {
+      padding: 10px 25px;
+      font-size: 1rem;
+      color: #fff;
+      background: #00c6ff;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .hero button:hover {
+      background: #008ac9;
+      transform: scale(1.05);
+    }
+
+    /* ===== ABOUT SECTION ===== */
+    .about {
+      padding: 80px 15%;
+      text-align: center;
+    }
+
+    .about h2 {
+      font-size: 2rem;
+      color: #00c6ff;
+      margin-bottom: 20px;
+    }
+
+    .about p {
+      line-height: 1.8;
+      font-size: 1.1rem;
+      color: #eee;
+    }
+
+    /* ===== SKILLS SECTION ===== */
+    .skills {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 80px 15%;
+      text-align: center;
+    }
+
+    .skills h2 {
+      color: #00c6ff;
+      font-size: 2rem;
+      margin-bottom: 30px;
+    }
+
+    .skill-list {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .skill {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 15px 25px;
+      border-radius: 15px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .skill:hover {
+      background: #00c6ff;
+      color: #000;
+      transform: scale(1.1);
+    }
+
+    /* ===== CONTACT SECTION ===== */
+    .contact {
+      padding: 80px 15%;
+      text-align: center;
+    }
+
+    .contact h2 {
+      color: #00c6ff;
+      font-size: 2rem;
+      margin-bottom: 25px;
+    }
+
+    .contact p {
+      font-size: 1rem;
+      margin-bottom: 20px;
+    }
+
+    .contact a {
+      color: #00c6ff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      background: rgba(255, 255, 255, 0.05);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sanan Sadiq</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Hey, I'm Sanan 👋</h2>
+    <h3>Graphic Designer | UI/UX Designer | Creative Thinker</h3>
+    <button onclick="window.location.href='#contact'">Hire Me</button>
+  </section>
+
+  <section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+      I'm Sanan Sadiq, a passionate designer from Islamabad 🎨.  
+      I love creating stunning visuals, beautiful interfaces, and designs that tell stories.  
+      From posters to mobile apps, I bring creativity, simplicity, and perfection to every project.
+    </p>
+  </section>
+
+  <section class="skills" id="skills">
+    <h2>My Skills</h2>
+    <div class="skill-list">
+      <div class="skill">Adobe Photoshop</div>
+      <div class="skill">Adobe Illustrator</div>
+      <div class="skill">Figma</div>
+      <div class="skill">Canva</div>
+      <div class="skill">UI/UX Design</div>
+      <div class="skill">Logo & Branding</div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:uiuxsanan@gmail.com">uiuxsanan@gmail.com</a></p>
+    <p>Phone: <a href="tel:03434389060">0343-4389060</a></p>
+    <p>Location: Islamabad, Pakistan 🇵🇰</p>
+  </section>
+
+  <footer>
+    © 2025 Sanan Sadiq | All Rights Reserved
+  </footer>
+  <br>
+</body>
+</html>
